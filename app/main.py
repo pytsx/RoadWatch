@@ -3,7 +3,7 @@ import math
 import os
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Annotated, Literal
+from typing import Annotated
 
 from fastapi import FastAPI, File, HTTPException, Query, Request, UploadFile
 from fastapi.staticfiles import StaticFiles
@@ -13,6 +13,7 @@ from app.cameras import router as cameras_router
 from app.domain import summarize
 from app.model import RoadDetector
 
+ANALYSIS_IMAGE_SIZE = 640
 MAX_BYTES = 8 * 1024 * 1024
 MAX_PIXELS = 16_000_000
 DEFAULT_WEIGHTS = Path(__file__).resolve().parents[1] / "runs/train/weights/best.pt"
@@ -43,7 +44,6 @@ Coordinate = Annotated[float, Query(ge=0, le=1)]
 def analyze(
     request: Request,
     file: Annotated[UploadFile, File()],
-    mode: Literal["standard", "distant"] = "standard",
     left: Coordinate = 0,
     top: Coordinate = 0,
     right: Coordinate = 1,
@@ -67,12 +67,10 @@ def analyze(
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as exc:
         raise HTTPException(422, "Envie uma imagem JPEG, PNG ou WebP válida.") from exc
     zone = (left, top, right, bottom)
-    if mode == "standard":
-        return summarize(detector.predict(image, confidence), zone, limit)
     w, h = image.size
     x, y = math.floor(left * w), math.floor(top * h)
     crop = image.crop((x, y, math.ceil(right * w), math.ceil(bottom * h)))
-    detections = detector.predict(crop, confidence, image_size=640)
+    detections = detector.predict(crop, confidence, image_size=ANALYSIS_IMAGE_SIZE)
     for detection in detections:
         x1, y1, x2, y2 = detection.box
         detection.box = ((x + x1 * crop.width) / w, (y + y1 * crop.height) / h,
@@ -80,4 +78,6 @@ def analyze(
     return summarize(detections, zone, limit)
 
 
-app.mount("/", StaticFiles(directory=Path(__file__).with_name("static"), html=True), name="web")
+FRONTEND_DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
+STATIC_DIR = FRONTEND_DIST if (FRONTEND_DIST / "index.html").is_file() else Path(__file__).with_name("static")
+app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="web")

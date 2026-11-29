@@ -1,4 +1,4 @@
-﻿# RoadWatch
+# RoadWatch
 
 O RoadWatch detecta e conta veículos em imagens, vídeos e câmeras rodoviárias da Caltrans. Este guia explica como baixar, instalar, executar, testar e treinar o projeto.
 
@@ -10,14 +10,18 @@ Confira se a pasta contém `requirements.txt` e `runs/train/weights/best.pt`. Na
 
 ## 2. Instale
 
-Instale o [Python 3.12](https://www.python.org/downloads/). No PowerShell aberto na pasta do projeto, execute:
+Instale o Python 3.12 e o Node.js LTS. No PowerShell aberto na pasta do projeto, execute:
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+Set-Location frontend
+npm install
+npm run build
+Set-Location ..
 ```
 
-A instalação é feita uma vez. Aguarde o comando terminar.
+A instalação e a compilação são feitas uma vez, ou novamente após mudanças no frontend. Aguarde cada comando terminar.
 
 ## 3. (Opcional) Prepare os dados e treine o modelo
 
@@ -69,18 +73,10 @@ O projeto inclui `demo/cars-passing-at-night.webm`. Não é necessário baixar e
 
 ## 6. Teste com uma imagem ou câmera Caltrans
 
-Carregue uma imagem JPEG, PNG ou WebP salva no computador ou use uma câmera da Caltrans:
+Envie uma imagem JPEG, PNG ou WebP para iniciar a análise da cena inteira automaticamente. Para usar a Caltrans, abra **Câmeras**, selecione a região e escolha a câmera. O RoadWatch carrega e analisa a captura automaticamente.
 
-1. Em **Câmeras rodoviárias**, selecione a rede e o distrito.
-2. Escolha uma câmera e clique em **Carregar imagem atual**.
-3. Marque a zona da pista e clique em **Processar**.
+Para analisar apenas uma parte da pista, arraste sobre a cena para marcar a zona e clique em **Processar**. A análise recorta a zona antes de enviá-la ao modelo.
 
-Câmeras podem estar temporariamente indisponíveis.
+## 7. Encerre
 
-## 7. Compare os modos
-
-Com a mesma imagem e a mesma zona, execute **Padrão** e **Veículos distantes** com a mesma confiança para comparar as detecções. O modo Veículos distantes recorta a zona antes da análise. O resultado depende da resolução e da nitidez da imagem.
-
-## 8. Encerre
-
-Volte ao PowerShell e pressione **Ctrl+C**. Para iniciar o RoadWatch novamente, repita a etapa 4 e abra o endereço local no navegador.
+Volte ao PowerShell e pressione **Ctrl+C**. Para iniciar o RoadWatch novamente, repita a etapa 4 e abra o endereço local no navegador. Se alterar o frontend, entre na pasta `frontend`, execute `npm run build` e volte à pasta principal antes de iniciar o servidor.

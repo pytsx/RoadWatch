@@ -29,3 +29,8 @@ runs/**
 
 # Manter o vídeo de demonstração que acompanha o projeto
 !demo/cars-passing-at-night.webm
+
+# Dependências e build do frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
