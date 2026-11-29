@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "source": "COCO val2017",
+  "splits": {
+    "train": {
+      "total": 500,
+      "positivas": 450,
+      "negativas": 50,
+      "imagens_por_classe": {
+        "carro": 271,
+        "ônibus": 97,
+        "caminhão": 129,
+        "motocicleta": 80,
+        "bicicleta": 77
+      },
+      "caixas_por_classe": {
+        "carro": 856,
+        "ônibus": 148,
+        "caminhão": 217,
+        "motocicleta": 156,
+        "bicicleta": 153
+      }
+    },
+    "val": {
+      "total": 100,
+      "positivas": 90,
+      "negativas": 10,
+      "imagens_por_classe": {
+        "carro": 63,
+        "motocicleta": 16,
+        "caminhão": 24,
+        "bicicleta": 13,
+        "ônibus": 17
+      },
+      "caixas_por_classe": {
+        "motocicleta": 17,
+        "carro": 177,
+        "caminhão": 33,
+        "bicicleta": 27,
+        "ônibus": 22
+      }
+    },
+    "test": {
+      "total": 100,
+      "positivas": 90,
+      "negativas": 10,
+      "imagens_por_classe": {
+        "ônibus": 17,
+        "carro": 53,
+        "bicicleta": 13,
+        "motocicleta": 12,
+        "caminhão": 31
+      },
+      "caixas_por_classe": {
+        "ônibus": 23,
+        "bicicleta": 23,
+        "carro": 212,
+        "motocicleta": 28,
+        "caminhão": 55
+      }
+    }
+  }
+}

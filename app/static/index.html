@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoadWatch · Monitoramento viário</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <header><strong>RoadWatch</strong><span id="health">Verificando modelo…</span></header>
+  <main>
+    <h1>Monitoramento viário</h1>
+    <div class="layout">
+      <section class="panel" aria-label="Mídia">
+        <div class="toolbar">
+          <label>Imagem ou vídeo <input type="file" id="media" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"></label>
+          <button id="analyze" disabled>Processar</button>
+        </div>
+        <fieldset id="remote">
+          <legend>C?meras rodovi?rias</legend>
+          <label>Rede e regi?o <select id="network"><option value="">Selecionar?</option></select></label>
+          <label>C?mera <select id="camera"></select></label>
+          <button id="snapshot" disabled>Carregar imagem atual</button>
+          <label><input id="auto-refresh" type="checkbox"> Atualizar a cada minuto</label>
+          <small id="camera-status" role="status"></small>
+        </fieldset>
+        <div class="viewport">
+          <p id="empty">Selecione uma imagem ou um vídeo para começar.</p>
+          <canvas id="screen" hidden aria-label="Cena com zona e caixas de detecção"></canvas>
+        </div>
+        <p id="status" role="status">Arraste sobre a cena para definir a zona.</p>
+      </section>
+      <aside class="panel">
+        <h2>Veículos na zona</h2>
+        <div id="total" class="total">—</div>
+        <p id="alert" role="status"></p>
+        <dl id="counts"></dl>
+        <div class="controls">
+          <label>Modo <select id="mode"><option value="standard">Padrão</option><option value="distant">Veículos distantes</option></select></label>
+          <label>Limite de alerta <input id="limit" type="number" min="1" max="300" value="5"></label>
+          <label>Confiança mínima (%) <input id="confidence" type="number" min="1" max="100" value="35"></label>
+          <button id="reset" disabled>Usar cena inteira</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

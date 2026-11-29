@@ -1,0 +1,31 @@
+﻿# Ambiente Python e arquivos temporários
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.cache
+
+# Dados baixados e conjuntos de treinamento
+*.zip
+datasets/
+
+# Resultados e checkpoints gerados durante treino e avaliação
+runs/**
+!runs/train/
+!runs/train/weights/
+!runs/train/weights/best.pt
+
+# Pesos auxiliares baixados automaticamente
+*.pt
+!runs/train/weights/best.pt
+
+# Imagens e vídeos locais de teste
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.webm
+
+# Manter o vídeo de demonstração que acompanha o projeto
+!demo/cars-passing-at-night.webm
