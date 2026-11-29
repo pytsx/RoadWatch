@@ -4,7 +4,7 @@ from threading import Lock
 from PIL import Image
 
 from app.domain import CLASSES, Detection
-from app.settings import IMAGE_SIZE
+IMAGE_SIZE = 320
 
 
 class RoadDetector:

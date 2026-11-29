@@ -3,18 +3,28 @@ import argparse
 import json
 from pathlib import Path
 
-from app.settings import IMAGE_SIZE
+DEFAULT_DATA = Path("datasets/roadwatch/dataset.yaml")
+DEFAULT_WEIGHTS = Path("runs/train/weights/best.pt")
+DEFAULT_DEVICE = "cpu"
+DEFAULT_THREADS = 4
+DEFAULT_EPOCHS = 15
+DEFAULT_BATCH = 8
+IMAGE_SIZE = 320
+TRAIN_SEED = 42
+WORKERS = 0
+SAVE_PLOTS = True
+RUNS_DIRECTORY = Path("runs")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["train", "test"])
-    parser.add_argument("--data", type=Path, default=Path("datasets/roadwatch/dataset.yaml"))
-    parser.add_argument("--weights", type=Path, default=Path("runs/train/weights/best.pt"))
-    parser.add_argument("--device", default="cpu")
-    parser.add_argument("--threads", type=int, default=4)
-    parser.add_argument("--epochs", type=int, default=15)
-    parser.add_argument("--batch", type=int, default=8)
+    parser.add_argument("--data", type=Path, default=DEFAULT_DATA)
+    parser.add_argument("--weights", type=Path, default=DEFAULT_WEIGHTS)
+    parser.add_argument("--device", default=DEFAULT_DEVICE)
+    parser.add_argument("--threads", type=int, default=DEFAULT_THREADS)
+    parser.add_argument("--epochs", type=int, default=DEFAULT_EPOCHS)
+    parser.add_argument("--batch", type=int, default=DEFAULT_BATCH)
     parser.add_argument("--imgsz", type=int, default=IMAGE_SIZE)
     args = parser.parse_args()
     if not args.data.is_file():
@@ -29,11 +39,11 @@ def main():
     torch.set_num_threads(args.threads)
 
     options = dict(data=str(args.data.resolve()), device=args.device, batch=args.batch,
-                   imgsz=args.imgsz, workers=0, plots=True, project=str(Path("runs").resolve()),
+                   imgsz=args.imgsz, workers=WORKERS, plots=SAVE_PLOTS, project=str(RUNS_DIRECTORY.resolve()),
                    name=args.action)
     if args.action == "train":
         model = YOLO("yolo11n.pt")
-        model.train(**options, epochs=args.epochs, seed=42)
+        model.train(**options, epochs=args.epochs, seed=TRAIN_SEED)
         print(f"Checkpoint: {model.trainer.best}")
     else:
         metrics = YOLO(str(args.weights)).val(**options, split="test")

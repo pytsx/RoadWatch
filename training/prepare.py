@@ -10,6 +10,11 @@ from zipfile import BadZipFile, ZipFile
 
 from app.domain import CLASSES
 
+DEFAULT_OUTPUT = Path("datasets/roadwatch")
+SPLIT_NAMES = ("train", "val", "test")
+DEFAULT_SPLIT_SIZES = (500, 100, 100)
+DEFAULT_SEED = 42
+
 
 def labels_by_image(coco):
     images = {image["id"]: image for image in coco["images"]}
@@ -38,11 +43,11 @@ def labels_by_image(coco):
     return images, labels, excluded
 
 
-def build_dataset(args, staging, target):
-    with ZipFile(args.annotations) as archive:
+def build_dataset(options, staging, target):
+    with ZipFile(options.annotations) as archive:
         coco = json.loads(archive.read("annotations/instances_val2017.json"))
     images, labels, excluded = labels_by_image(coco)
-    rng = random.Random(args.seed)
+    rng = random.Random(options.seed)
     candidates = sorted(images.keys() - excluded)
     rng.shuffle(candidates)
     positives = [i for i in candidates if labels.get(i)]
@@ -51,8 +56,8 @@ def build_dataset(args, staging, target):
     manifest = []
     stats = {}
     seen = set()
-    with ZipFile(args.images) as archive:
-        for split, size in zip(("train", "val", "test"), args.sizes, strict=True):
+    with ZipFile(options.images) as archive:
+        for split, size in zip(SPLIT_NAMES, options.sizes, strict=True):
             image_dir, label_dir = (staging / folder / split for folder in ("images", "labels"))
             image_dir.mkdir(parents=True)
             label_dir.mkdir(parents=True)
@@ -91,20 +96,20 @@ def build_dataset(args, staging, target):
     config = {"path": str(target), **{split: f"images/{split}" for split in stats}, "names": names}
     (staging / "dataset.yaml").write_text(json.dumps(config, ensure_ascii=False, indent=2),
                                          encoding="utf-8")
-    report = {"seed": args.seed, "source": "COCO val2017", "splits": stats}
+    report = {"seed": options.seed, "source": "COCO val2017", "splits": stats}
     (staging / "stats.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     (staging / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     return report
 
 
-def prepare(args):
-    target = args.output.resolve()
+def prepare(options):
+    target = options.output.resolve()
     if target.exists():
         raise ValueError(f"O destino já existe: {target}. Escolha outro --output.")
     target.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".roadwatch-", dir=target.parent) as temporary:
         staging = Path(temporary) / "dataset"
-        report = build_dataset(args, staging, target)
+        report = build_dataset(options, staging, target)
         staging.rename(target)
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
@@ -113,10 +118,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--annotations", required=True, type=Path)
     parser.add_argument("--images", required=True, type=Path)
-    parser.add_argument("--output", type=Path, default=Path("datasets/roadwatch"))
-    parser.add_argument("--sizes", nargs=3, type=int, default=(500, 100, 100),
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--sizes", nargs=3, type=int, default=DEFAULT_SPLIT_SIZES,
                         metavar=("TREINO", "VAL", "TESTE"))
-    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
     options = parser.parse_args()
     if min(options.sizes) < 1:
         parser.error("--sizes exige três inteiros positivos")
