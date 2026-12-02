@@ -1,13 +1,13 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://excalidraw.com",
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
   "elements": [
     {
       "type": "text",
       "id": "id1",
       "x": 70,
-      "y": 35,
+      "y": 33,
       "width": 1900,
       "height": 45,
       "strokeColor": "#1e40af",
@@ -19,11 +19,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41001,
-      "version": 1,
-      "versionNonce": 51001,
+      "version": 3,
+      "versionNonce": 530528500,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "ROADWATCH  ·  PIPELINE DE TREINAMENTO",
@@ -33,7 +33,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "a0",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242441098,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -51,11 +56,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41002,
-      "version": 1,
-      "versionNonce": 51002,
+      "version": 2,
+      "versionNonce": 671774412,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "O dado muda de formato em cada etapa. Os adapters convertem as fontes; o núcleo comum publica um contrato YOLO único.",
@@ -65,7 +70,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "a1",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -83,11 +93,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41003,
-      "version": 1,
-      "versionNonce": 51003,
+      "version": 2,
+      "versionNonce": 219556852,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "A  COCO  ·  ZIP + JSON",
@@ -97,7 +107,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "a2",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -115,11 +130,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41004,
-      "version": 1,
-      "versionNonce": 51004,
+      "version": 2,
+      "versionNonce": 397000012,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "B  MIO-TCD  ·  CSV + IMAGENS",
@@ -129,7 +144,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "a3",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -147,11 +167,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41005,
-      "version": 1,
-      "versionNonce": 51005,
+      "version": 2,
+      "versionNonce": 1590988148,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "C  CONTEXTO COMUM  ·  BYTES, DEDUPLICAÇÃO E SPLITS",
@@ -161,7 +181,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "a4",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -179,8 +204,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41006,
-      "version": 1,
-      "versionNonce": 51006,
+      "version": 2,
+      "versionNonce": 278672332,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -194,7 +219,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a5",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -212,11 +241,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41007,
-      "version": 1,
-      "versionNonce": 51007,
+      "version": 2,
+      "versionNonce": 2102050548,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "1  Arquivos de origem",
@@ -226,7 +255,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id6"
+      "containerId": "id6",
+      "index": "a6",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -244,11 +278,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41008,
-      "version": 1,
-      "versionNonce": 51008,
+      "version": 2,
+      "versionNonce": 1627118156,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "annotations_trainval2017.zip\ninstances_val2017.json\nval2017.zip → imagens JPEG",
@@ -258,7 +292,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id6"
+      "containerId": "id6",
+      "index": "a7",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -276,8 +315,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41009,
-      "version": 1,
-      "versionNonce": 51009,
+      "version": 2,
+      "versionNonce": 553566324,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -291,7 +330,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a8",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -309,11 +352,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41010,
-      "version": 1,
-      "versionNonce": 51010,
+      "version": 2,
+      "versionNonce": 60993740,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "2  Parse do adapter",
@@ -323,7 +366,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id9"
+      "containerId": "id9",
+      "index": "a9",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -341,11 +389,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41011,
-      "version": 1,
-      "versionNonce": 51011,
+      "version": 2,
+      "versionNonce": 28742132,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "CocoDataset.from_json() cria\nCocoImage e CocoAnnotation.\nimages[] indexado por ID;\nannotations[] ligada a image_id.",
@@ -355,7 +403,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id9"
+      "containerId": "id9",
+      "index": "aA",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -373,8 +426,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41012,
-      "version": 1,
-      "versionNonce": 51012,
+      "version": 2,
+      "versionNonce": 137017164,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -388,7 +441,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aB",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -406,11 +463,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41013,
-      "version": 1,
-      "versionNonce": 51013,
+      "version": 2,
+      "versionNonce": 1853371252,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "3  Mapear classe + caixa",
@@ -420,7 +477,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id12"
+      "containerId": "id12",
+      "index": "aC",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -438,11 +500,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41014,
-      "version": 1,
-      "versionNonce": 51014,
+      "version": 2,
+      "versionNonce": 2062413260,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Categorias COCO 2,3,4,6,8\nviram IDs contíguos 0–4.\nXYWH em pixels → XYXY:\n(x, y, x+w, y+h).",
@@ -452,7 +514,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id12"
+      "containerId": "id12",
+      "index": "aD",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -470,8 +537,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41015,
-      "version": 1,
-      "versionNonce": 51015,
+      "version": 2,
+      "versionNonce": 1703519476,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -485,7 +552,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aE",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -503,11 +574,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41016,
-      "version": 1,
-      "versionNonce": 51016,
+      "version": 2,
+      "versionNonce": 1292260428,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "4  Validar e normalizar",
@@ -517,7 +588,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id15"
+      "containerId": "id15",
+      "index": "aF",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -535,11 +611,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41017,
-      "version": 1,
-      "versionNonce": 51017,
+      "version": 2,
+      "versionNonce": 745596532,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "normalize_box recorta a caixa\naos limites W×H e rejeita área\ninválida. XYXY → (cx,cy,w,h)\nrelativos entre 0 e 1.",
@@ -549,7 +625,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id15"
+      "containerId": "id15",
+      "index": "aG",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -567,8 +648,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41018,
-      "version": 1,
-      "versionNonce": 51018,
+      "version": 2,
+      "versionNonce": 1011739340,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -582,7 +663,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aH",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -600,11 +685,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41019,
-      "version": 1,
-      "versionNonce": 51019,
+      "version": 2,
+      "versionNonce": 1744041972,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "5  DatasetImage",
@@ -614,7 +699,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id18"
+      "containerId": "id18",
+      "index": "aI",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -632,11 +722,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41020,
-      "version": 1,
-      "versionNonce": 51020,
+      "version": 2,
+      "versionNonce": 996061516,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "id, filename, width, height,\nlabels: NormalizedBox[], source.\nCategoria desconhecida é ignorada;\ncrowd/caixa inválida exclui a imagem.",
@@ -646,7 +736,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id18"
+      "containerId": "id18",
+      "index": "aJ",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -664,8 +759,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41021,
-      "version": 1,
-      "versionNonce": 51021,
+      "version": 2,
+      "versionNonce": 874043764,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -679,7 +774,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aK",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -697,11 +796,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41022,
-      "version": 1,
-      "versionNonce": 51022,
+      "version": 2,
+      "versionNonce": 1502783436,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "6  COCOSampling",
@@ -711,7 +810,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id21"
+      "containerId": "id21",
+      "index": "aL",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -729,11 +833,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41023,
-      "version": 1,
-      "versionNonce": 51023,
+      "version": 2,
+      "versionNonce": 1009093364,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Ordena + embaralha com seed.\nPor split: size-size//10 positivas;\nsize//10 negativas. Exige cada classe.\nChama SamplingContext.select()\npor candidato; SelectedImage retorna\ne preenche o DatasetSplit.",
@@ -743,7 +847,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id21"
+      "containerId": "id21",
+      "index": "aM",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "arrow",
@@ -761,11 +870,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41024,
-      "version": 1,
-      "versionNonce": 51024,
+      "version": 2,
+      "versionNonce": 721669708,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -781,7 +890,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aN",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -799,11 +913,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41025,
-      "version": 1,
-      "versionNonce": 51025,
+      "version": 2,
+      "versionNonce": 1386220660,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -819,7 +933,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aO",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -837,11 +956,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41026,
-      "version": 1,
-      "versionNonce": 51026,
+      "version": 2,
+      "versionNonce": 814490828,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -857,7 +976,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aP",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -875,11 +999,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41027,
-      "version": 1,
-      "versionNonce": 51027,
+      "version": 2,
+      "versionNonce": 156130804,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -895,7 +1019,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aQ",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -913,11 +1042,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41028,
-      "version": 1,
-      "versionNonce": 51028,
+      "version": 2,
+      "versionNonce": 1069919052,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -933,7 +1062,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aR",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "rectangle",
@@ -951,8 +1085,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41029,
-      "version": 1,
-      "versionNonce": 51029,
+      "version": 2,
+      "versionNonce": 1228308340,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -966,7 +1100,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aS",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -984,11 +1122,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41030,
-      "version": 1,
-      "versionNonce": 51030,
+      "version": 2,
+      "versionNonce": 1795842508,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Exemplo da transformação COCO",
@@ -998,7 +1136,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id29"
+      "containerId": "id29",
+      "index": "aT",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1016,11 +1159,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41031,
-      "version": 1,
-      "versionNonce": 51031,
+      "version": 2,
+      "versionNonce": 1788768500,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "bbox=[100,40,80,60] em W=400,H=200\nXYWH → XYXY = [100,40,180,100]\nYOLO = (0.350, 0.350, 0.200, 0.300)",
@@ -1030,7 +1173,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id29"
+      "containerId": "id29",
+      "index": "aU",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1048,8 +1196,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41032,
-      "version": 1,
-      "versionNonce": 51032,
+      "version": 2,
+      "versionNonce": 1769228364,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1063,7 +1211,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aV",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1081,11 +1233,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41033,
-      "version": 1,
-      "versionNonce": 51033,
+      "version": 2,
+      "versionNonce": 1292644980,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Saída do sampler",
@@ -1095,7 +1247,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id32"
+      "containerId": "id32",
+      "index": "aW",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1113,11 +1270,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41034,
-      "version": 1,
-      "versionNonce": 51034,
+      "version": 2,
+      "versionNonce": 2128436940,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "DatasetSplit(\"train\" | \"val\" | \"test\")\nContém SelectedImage aceita pelo\ncontexto comum (bytes + SHA-256).",
@@ -1127,7 +1284,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id32"
+      "containerId": "id32",
+      "index": "aX",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1145,8 +1307,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41035,
-      "version": 1,
-      "versionNonce": 51035,
+      "version": 2,
+      "versionNonce": 1866843124,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1160,7 +1322,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aY",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1178,11 +1344,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41036,
-      "version": 1,
-      "versionNonce": 51036,
+      "version": 2,
+      "versionNonce": 1675601228,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Exclusões do adapter",
@@ -1192,7 +1358,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id35"
+      "containerId": "id35",
+      "index": "aZ",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1210,11 +1381,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41037,
-      "version": 1,
-      "versionNonce": 51037,
+      "version": 2,
+      "versionNonce": 122758516,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Categoria desconhecida: sem caixa.\niscrowd ou caixa inválida: exclui\na imagem inteira.",
@@ -1224,7 +1395,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id35"
+      "containerId": "id35",
+      "index": "aa",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1242,8 +1418,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41038,
-      "version": 1,
-      "versionNonce": 51038,
+      "version": 2,
+      "versionNonce": 768941004,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1257,7 +1433,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ab",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1275,11 +1455,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41039,
-      "version": 1,
-      "versionNonce": 51039,
+      "version": 2,
+      "versionNonce": 443832052,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "1  Arquivos de origem",
@@ -1289,7 +1469,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id38"
+      "containerId": "id38",
+      "index": "ac",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1307,11 +1492,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41040,
-      "version": 1,
-      "versionNonce": 51040,
+      "version": 2,
+      "versionNonce": 920109644,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "gt_train.csv + pasta train/.\nCSV com 6 campos por linha:\nimage_id, classe, x1, y1, x2, y2.",
@@ -1321,7 +1506,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id38"
+      "containerId": "id38",
+      "index": "ad",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1339,8 +1529,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41041,
-      "version": 1,
-      "versionNonce": 51041,
+      "version": 2,
+      "versionNonce": 355817588,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1354,7 +1544,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ae",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1372,11 +1566,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41042,
-      "version": 1,
-      "versionNonce": 51042,
+      "version": 2,
+      "versionNonce": 96573644,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "2  Ler e agrupar CSV",
@@ -1386,7 +1580,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id41"
+      "containerId": "id41",
+      "index": "af",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1404,11 +1603,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41043,
-      "version": 1,
-      "versionNonce": 51043,
+      "version": 2,
+      "versionNonce": 1666853364,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "_load_annotations() aceita\ncabeçalho conhecido, valida seis\ncolunas e números, agrupa linhas\npor ID em MIOAnnotation.",
@@ -1418,7 +1617,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id41"
+      "containerId": "id41",
+      "index": "ag",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1436,8 +1640,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41044,
-      "version": 1,
-      "versionNonce": 51044,
+      "version": 2,
+      "versionNonce": 908894028,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1451,7 +1655,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ah",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1469,11 +1677,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41045,
-      "version": 1,
-      "versionNonce": 51045,
+      "version": 2,
+      "versionNonce": 132696948,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "3  Canonicalizar IDs/classes",
@@ -1483,7 +1691,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id44"
+      "containerId": "id44",
+      "index": "ai",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1501,11 +1714,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41046,
-      "version": 1,
-      "versionNonce": 51046,
+      "version": 2,
+      "versionNonce": 1618138572,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "IDs: basename sem extensão;\nIDs numéricos perdem zeros à esquerda.\nClasse: lowercase, espaços/hífens\nnormalizados antes do CLASS_MAP.",
@@ -1515,7 +1728,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id44"
+      "containerId": "id44",
+      "index": "aj",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1533,8 +1751,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41047,
-      "version": 1,
-      "versionNonce": 51047,
+      "version": 2,
+      "versionNonce": 891763956,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1548,7 +1766,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ak",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1566,11 +1788,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41048,
-      "version": 1,
-      "versionNonce": 51048,
+      "version": 2,
+      "versionNonce": 28195916,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "4  Política de rótulo",
@@ -1580,7 +1802,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id47"
+      "containerId": "id47",
+      "index": "al",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1598,11 +1825,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41049,
-      "version": 1,
-      "versionNonce": 51049,
+      "version": 2,
+      "versionNonce": 1687912052,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "bicycle → 0; car/pickup/work van → 1\nmotorcycle → 2; bus → 3\narticulated/single-unit truck → 4\npedestrian: ignore (sem caixa)\nClasse ambígua: exclui a imagem.",
@@ -1612,7 +1839,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id47"
+      "containerId": "id47",
+      "index": "am",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1630,8 +1862,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41050,
-      "version": 1,
-      "versionNonce": 51050,
+      "version": 2,
+      "versionNonce": 1673056972,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1645,7 +1877,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "an",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1663,11 +1899,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41051,
-      "version": 1,
-      "versionNonce": 51051,
+      "version": 2,
+      "versionNonce": 1863028724,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "5  Validar + DatasetImage",
@@ -1677,7 +1913,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id50"
+      "containerId": "id50",
+      "index": "ao",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1695,11 +1936,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41052,
-      "version": 1,
-      "versionNonce": 51052,
+      "version": 2,
+      "versionNonce": 86808908,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Indexa jpg/jpeg/png; exige imagem\npara cada ID anotado. Pillow valida\nformato/dimensões; XYXY → caixa\nYOLO normalizada. Guarda path e W×H.\nEx.: [20,30,60,80] em 100×100\n→ (0.40, 0.55, 0.40, 0.50).",
@@ -1709,7 +1950,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id50"
+      "containerId": "id50",
+      "index": "ap",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1727,8 +1973,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41053,
-      "version": 1,
-      "versionNonce": 51053,
+      "version": 2,
+      "versionNonce": 612200820,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -1742,7 +1988,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aq",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -1760,11 +2010,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41054,
-      "version": 1,
-      "versionNonce": 51054,
+      "version": 2,
+      "versionNonce": 23302092,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "6  MIOTCDSampling",
@@ -1774,7 +2024,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id53"
+      "containerId": "id53",
+      "index": "ar",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -1792,11 +2047,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41055,
-      "version": 1,
-      "versionNonce": 51055,
+      "version": 2,
+      "versionNonce": 1681335028,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Seed embaralha IDs ordenados.\nReserva mínimos da classe rara: test\n→ val → train; depois preenche quotas.\nChama SamplingContext.select()\npor ID; SelectedImage forma o split.",
@@ -1806,7 +2061,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id53"
+      "containerId": "id53",
+      "index": "as",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "arrow",
@@ -1824,11 +2084,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41056,
-      "version": 1,
-      "versionNonce": 51056,
+      "version": 2,
+      "versionNonce": 2021111372,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -1844,7 +2104,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "at",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -1862,11 +2127,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41057,
-      "version": 1,
-      "versionNonce": 51057,
+      "version": 2,
+      "versionNonce": 884909172,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -1882,7 +2147,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "au",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -1900,11 +2170,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41058,
-      "version": 1,
-      "versionNonce": 51058,
+      "version": 2,
+      "versionNonce": 2000882892,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -1920,7 +2190,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "av",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -1938,11 +2213,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41059,
-      "version": 1,
-      "versionNonce": 51059,
+      "version": 2,
+      "versionNonce": 1541010932,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -1958,7 +2233,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "aw",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -1976,11 +2256,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41060,
-      "version": 1,
-      "versionNonce": 51060,
+      "version": 2,
+      "versionNonce": 1600099148,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -1996,7 +2276,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "ax",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "rectangle",
@@ -2014,8 +2299,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41061,
-      "version": 1,
-      "versionNonce": 51061,
+      "version": 2,
+      "versionNonce": 1989089140,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2029,7 +2314,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ay",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2047,11 +2336,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41062,
-      "version": 1,
-      "versionNonce": 51062,
+      "version": 2,
+      "versionNonce": 1327974860,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Taxonomia efetiva (IDs YOLO)",
@@ -2061,7 +2350,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id61"
+      "containerId": "id61",
+      "index": "az",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2079,11 +2373,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41063,
-      "version": 1,
-      "versionNonce": 51063,
+      "version": 2,
+      "versionNonce": 287574260,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "0 bicicleta   1 carro   2 motocicleta\n3 ônibus      4 caminhão\nOs mesmos nomes/índices chegam ao YAML.",
@@ -2093,7 +2387,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id61"
+      "containerId": "id61",
+      "index": "b00",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2111,8 +2410,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41064,
-      "version": 1,
-      "versionNonce": 51064,
+      "version": 2,
+      "versionNonce": 162803788,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2126,7 +2425,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b01",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2144,11 +2447,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41065,
-      "version": 1,
-      "versionNonce": 51065,
+      "version": 2,
+      "versionNonce": 1058982516,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Saída do sampler",
@@ -2158,7 +2461,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id64"
+      "containerId": "id64",
+      "index": "b02",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2176,11 +2484,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41066,
-      "version": 1,
-      "versionNonce": 51066,
+      "version": 2,
+      "versionNonce": 1591756492,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "DatasetSplit + SelectedImage.\nTamanhos train/val/test = 1000/300/300.\nMín/classe train/val/test = 20/5/5 (config).",
@@ -2190,7 +2498,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id64"
+      "containerId": "id64",
+      "index": "b03",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2208,8 +2521,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41067,
-      "version": 1,
-      "versionNonce": 51067,
+      "version": 2,
+      "versionNonce": 860183540,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2223,7 +2536,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b04",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2241,11 +2558,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41068,
-      "version": 1,
-      "versionNonce": 51068,
+      "version": 2,
+      "versionNonce": 323325260,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Exclusões / validações",
@@ -2255,7 +2572,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id67"
+      "containerId": "id67",
+      "index": "b05",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2273,11 +2595,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41069,
-      "version": 1,
-      "versionNonce": 51069,
+      "version": 2,
+      "versionNonce": 1469955444,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Sem arquivo: erro de fonte.\nFormato/caixa/classe ambígua: excluída.\nPedestrian: pode gerar negativo; unannotated: contada fora da seleção.",
@@ -2287,7 +2609,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id67"
+      "containerId": "id67",
+      "index": "b06",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2305,8 +2632,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41070,
-      "version": 1,
-      "versionNonce": 51070,
+      "version": 2,
+      "versionNonce": 1212023756,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2320,7 +2647,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b07",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2338,11 +2669,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41071,
-      "version": 1,
-      "versionNonce": 51071,
+      "version": 2,
+      "versionNonce": 1701703412,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "7  SamplingContext.select(image)",
@@ -2352,7 +2683,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id70"
+      "containerId": "id70",
+      "index": "b08",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2370,11 +2706,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41072,
-      "version": 1,
-      "versionNonce": 51072,
+      "version": 2,
+      "versionNonce": 1675864652,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "A estratégia chama adapter.read_image(id).\nCOCO lê bytes do membro no ZIP; MIO lê\no path indexado e decodifica com Pillow.\nConfere formato/dimensões antes do hash.",
@@ -2384,7 +2720,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id70"
+      "containerId": "id70",
+      "index": "b09",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2402,8 +2743,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41073,
-      "version": 1,
-      "versionNonce": 51073,
+      "version": 2,
+      "versionNonce": 2101080180,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2417,7 +2758,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0A",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2435,11 +2780,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41074,
-      "version": 1,
-      "versionNonce": 51074,
+      "version": 2,
+      "versionNonce": 2031124684,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "8  SHA-256 global",
@@ -2449,7 +2794,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id73"
+      "containerId": "id73",
+      "index": "b0B",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2467,11 +2817,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41075,
-      "version": 1,
-      "versionNonce": 51075,
+      "version": 2,
+      "versionNonce": 1053671924,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "ImageRegistry hasheia os bytes reais,\nnão o nome/ID. Um conjunto único\ncompartilhado entre train/val/test\nimpede vazamento de conteúdo duplicado.",
@@ -2481,7 +2831,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id73"
+      "containerId": "id73",
+      "index": "b0C",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2499,8 +2854,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41076,
-      "version": 1,
-      "versionNonce": 51076,
+      "version": 2,
+      "versionNonce": 794724172,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2514,7 +2869,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0D",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2532,11 +2891,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41077,
-      "version": 1,
-      "versionNonce": 51077,
+      "version": 2,
+      "versionNonce": 1630102388,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "9  Duas saídas do controle",
@@ -2546,7 +2905,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id76"
+      "containerId": "id76",
+      "index": "b0E",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2564,11 +2928,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41078,
-      "version": 1,
-      "versionNonce": 51078,
+      "version": 2,
+      "versionNonce": 724024780,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "HASH NOVO → SelectedImage(image,\ncontent, sha256) retorna ao sampler.\nHASH REPETIDO / leitura inválida →\nrejeita candidato e conta exclusão.",
@@ -2578,7 +2942,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id76"
+      "containerId": "id76",
+      "index": "b0F",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2596,8 +2965,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41079,
-      "version": 1,
-      "versionNonce": 51079,
+      "version": 2,
+      "versionNonce": 1251267828,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2611,7 +2980,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0G",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2629,11 +3002,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41080,
-      "version": 1,
-      "versionNonce": 51080,
+      "version": 2,
+      "versionNonce": 1971725388,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "10  DatasetPreparer",
@@ -2643,7 +3016,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id79"
+      "containerId": "id79",
+      "index": "b0H",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2661,11 +3039,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41081,
-      "version": 1,
-      "versionNonce": 51081,
+      "version": 2,
+      "versionNonce": 680924788,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Recebe os três DatasetSplit. Confere\na ordem configurada e o tamanho exato\nde cada split antes da gravação.",
@@ -2675,7 +3053,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id79"
+      "containerId": "id79",
+      "index": "b0I",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2693,8 +3076,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41082,
-      "version": 1,
-      "versionNonce": 51082,
+      "version": 2,
+      "versionNonce": 1683208908,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2708,7 +3091,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0J",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "text",
@@ -2726,11 +3113,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41083,
-      "version": 1,
-      "versionNonce": 51083,
+      "version": 2,
+      "versionNonce": 133375988,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "11  Staging → publicação",
@@ -2740,7 +3127,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id82"
+      "containerId": "id82",
+      "index": "b0K",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -2758,11 +3150,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41084,
-      "version": 1,
-      "versionNonce": 51084,
+      "version": 2,
+      "versionNonce": 36340044,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Copia bytes originais + labels em staging.\nGera YAML, stats e manifesto no mesmo volume.\nDepois do sucesso: rename publica o diretório.\nFalha antes: temporários removidos, sem saída parcial.",
@@ -2772,7 +3164,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id82"
+      "containerId": "id82",
+      "index": "b0L",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106,
+      "autoResize": true
     },
     {
       "type": "arrow",
@@ -2790,11 +3187,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41085,
-      "version": 1,
-      "versionNonce": 51085,
+      "version": 2,
+      "versionNonce": 1823607156,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -2810,7 +3207,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0M",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -2828,11 +3230,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41086,
-      "version": 1,
-      "versionNonce": 51086,
+      "version": 2,
+      "versionNonce": 1986295756,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -2848,7 +3250,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0N",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -2866,11 +3273,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41087,
-      "version": 1,
-      "versionNonce": 51087,
+      "version": 2,
+      "versionNonce": 1780005620,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -2886,7 +3293,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0O",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432106
     },
     {
       "type": "arrow",
@@ -2904,11 +3316,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41088,
-      "version": 1,
-      "versionNonce": 51088,
+      "version": 2,
+      "versionNonce": 1830526540,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -2924,7 +3336,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0P",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "text",
@@ -2942,11 +3359,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41091,
-      "version": 1,
-      "versionNonce": 51091,
+      "version": 2,
+      "versionNonce": 984431732,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "D  CONTRATO PUBLICADO E CONSUMIDO PELO MODELO",
@@ -2956,7 +3373,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": null
+      "containerId": null,
+      "index": "b0Q",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -2974,8 +3396,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41092,
-      "version": 1,
-      "versionNonce": 51092,
+      "version": 2,
+      "versionNonce": 2133456076,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -2989,7 +3411,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0R",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "text",
@@ -3007,11 +3433,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41093,
-      "version": 1,
-      "versionNonce": 51093,
+      "version": 2,
+      "versionNonce": 1479904756,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Estrutura final no diretório de saída",
@@ -3021,7 +3447,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id92"
+      "containerId": "id92",
+      "index": "b0S",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -3039,11 +3470,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41094,
-      "version": 1,
-      "versionNonce": 51094,
+      "version": 2,
+      "versionNonce": 438926156,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "images/{train,val,test}/<arquivo original>\nlabels/{train,val,test}/<mesmo nome>.txt\ndataset.yaml: path final, splits, nomes\nstats: totais, positivas/negativas, classes/caixas, sizes\nmanifest: split, ID, arquivo, SHA-256, source; MIO inclui W/H/objects",
@@ -3053,7 +3484,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id92"
+      "containerId": "id92",
+      "index": "b0T",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -3071,8 +3507,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41095,
-      "version": 1,
-      "versionNonce": 51095,
+      "version": 2,
+      "versionNonce": 330805108,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -3086,7 +3522,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0U",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "text",
@@ -3104,11 +3544,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41096,
-      "version": 1,
-      "versionNonce": 51096,
+      "version": 2,
+      "versionNonce": 1752445388,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "Linha labels/*.txt",
@@ -3118,7 +3558,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id95"
+      "containerId": "id95",
+      "index": "b0V",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -3136,11 +3581,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41097,
-      "version": 1,
-      "versionNonce": 51097,
+      "version": 2,
+      "versionNonce": 762945780,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "class_id center_x center_y width height\nExemplo: 1 0.35000000 0.35000000 0.20000000 0.30000000\nImagem negativa → arquivo .txt vazio.",
@@ -3150,7 +3595,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id95"
+      "containerId": "id95",
+      "index": "b0W",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -3168,8 +3618,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41098,
-      "version": 1,
-      "versionNonce": 51098,
+      "version": 2,
+      "versionNonce": 958666828,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -3183,7 +3633,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0X",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "text",
@@ -3201,11 +3655,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41099,
-      "version": 1,
-      "versionNonce": 51099,
+      "version": 2,
+      "versionNonce": 1828807284,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "12  Configuração → YOLO",
@@ -3215,7 +3669,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id98"
+      "containerId": "id98",
+      "index": "b0Y",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -3233,11 +3692,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41100,
-      "version": 1,
-      "versionNonce": 51100,
+      "version": 2,
+      "versionNonce": 1746087628,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "safe_config() junta singleton global\ne configuração do provedor.\nbuild_training_options() monta data, device,\nbatch, imgsz, workers, project, name,\nepochs e seed; define threads PyTorch.",
@@ -3247,7 +3706,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id98"
+      "containerId": "id98",
+      "index": "b0Z",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -3265,8 +3729,8 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41101,
-      "version": 1,
-      "versionNonce": 51101,
+      "version": 2,
+      "versionNonce": 957674484,
       "isDeleted": false,
       "groupIds": [],
       "boundElements": [
@@ -3280,7 +3744,11 @@
         }
       ],
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0a",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "text",
@@ -3298,11 +3766,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41102,
-      "version": 1,
-      "versionNonce": 51102,
+      "version": 2,
+      "versionNonce": 1172010316,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "13  Treinar / avaliar",
@@ -3312,7 +3780,12 @@
       "textAlign": "left",
       "verticalAlign": "middle",
       "lineHeight": 1.2,
-      "containerId": "id101"
+      "containerId": "id101",
+      "index": "b0b",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "text",
@@ -3330,11 +3803,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41103,
-      "version": 1,
-      "versionNonce": 51103,
+      "version": 2,
+      "versionNonce": 800740724,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "text": "train.py: YOLO(base_model).train(...)\n→ runs/.../weights/best.pt\ntest.py: YOLO(weights).val(split=\"test\")\n→ test_metrics.json (P, R, mAP50, mAP50-95)",
@@ -3344,7 +3817,12 @@
       "textAlign": "left",
       "verticalAlign": "top",
       "lineHeight": 1.2,
-      "containerId": "id101"
+      "containerId": "id101",
+      "index": "b0c",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "autoResize": true
     },
     {
       "type": "arrow",
@@ -3362,11 +3840,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41104,
-      "version": 1,
-      "versionNonce": 51104,
+      "version": 2,
+      "versionNonce": 2144791500,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3382,7 +3860,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0d",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "arrow",
@@ -3400,11 +3883,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41105,
-      "version": 1,
-      "versionNonce": 51105,
+      "version": 2,
+      "versionNonce": 1043826420,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3420,7 +3903,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0e",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "arrow",
@@ -3438,11 +3926,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41106,
-      "version": 1,
-      "versionNonce": 51106,
+      "version": 2,
+      "versionNonce": 136286796,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3458,7 +3946,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0f",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "line",
@@ -3476,11 +3969,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41107,
-      "version": 1,
-      "versionNonce": 51107,
+      "version": 2,
+      "versionNonce": 957515892,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3492,7 +3985,16 @@
           0,
           1280
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0g",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3510,11 +4012,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41108,
-      "version": 1,
-      "versionNonce": 51108,
+      "version": 2,
+      "versionNonce": 2106550476,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3526,7 +4028,16 @@
           0,
           370
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0h",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3544,11 +4055,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 41109,
-      "version": 1,
-      "versionNonce": 51109,
+      "version": 2,
+      "versionNonce": 1947294196,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3560,7 +4071,16 @@
           0,
           210
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0i",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3578,11 +4098,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62109,
-      "version": 1,
-      "versionNonce": 63109,
+      "version": 2,
+      "versionNonce": 331378508,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3594,7 +4114,16 @@
           120,
           0
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0j",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3612,11 +4141,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62110,
-      "version": 1,
-      "versionNonce": 63110,
+      "version": 2,
+      "versionNonce": 1513749364,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3628,12 +4157,21 @@
           0,
           780
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0k",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
       "id": "coco-flow-c",
-      "x": 200,
+      "x": 2770,
       "y": 1147,
       "width": 2570,
       "height": 0,
@@ -3646,23 +4184,32 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62111,
-      "version": 1,
-      "versionNonce": 63111,
+      "version": 2,
+      "versionNonce": 2064426444,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
         [
-          2570,
+          0,
           0
         ],
         [
-          0,
+          -2570,
           0
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0l",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "arrow",
@@ -3680,11 +4227,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62112,
-      "version": 1,
-      "versionNonce": 63112,
+      "version": 2,
+      "versionNonce": 97676532,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3700,7 +4247,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0m",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "line",
@@ -3718,11 +4270,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62113,
-      "version": 1,
-      "versionNonce": 63113,
+      "version": 2,
+      "versionNonce": 1217268812,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3734,7 +4286,16 @@
           55,
           0
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0n",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3752,11 +4313,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62114,
-      "version": 1,
-      "versionNonce": 63114,
+      "version": 2,
+      "versionNonce": 1482731124,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3768,12 +4329,21 @@
           0,
           313
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0o",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
       "id": "mio-flow-c",
-      "x": 450,
+      "x": 2705,
       "y": 1155,
       "width": 2255,
       "height": 0,
@@ -3786,23 +4356,32 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62115,
-      "version": 1,
-      "versionNonce": 63115,
+      "version": 2,
+      "versionNonce": 1579066060,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
         [
-          2255,
+          0,
           0
         ],
         [
-          0,
+          -2255,
           0
         ]
-      ]
+      ],
+      "lastCommittedPoint": null,
+      "index": "b0p",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "arrow",
@@ -3820,11 +4399,11 @@
       "opacity": 100,
       "angle": 0,
       "seed": 62116,
-      "version": 1,
-      "versionNonce": 63116,
+      "version": 2,
+      "versionNonce": 313180148,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
       "locked": false,
       "points": [
@@ -3840,7 +4419,12 @@
       "startBinding": null,
       "endBinding": null,
       "startArrowhead": null,
-      "endArrowhead": "arrow"
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null,
+      "index": "b0q",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     },
     {
       "type": "line",
@@ -3851,7 +4435,7 @@
       "height": 0,
       "strokeColor": "#047857",
       "seed": 64115,
-      "versionNonce": 65115,
+      "versionNonce": 1381525836,
       "points": [
         [
           0,
@@ -3869,12 +4453,21 @@
       "roughness": 0,
       "opacity": 100,
       "angle": 0,
-      "version": 1,
+      "version": 2,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
-      "locked": false
+      "locked": false,
+      "lastCommittedPoint": null,
+      "index": "b0r",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3885,7 +4478,7 @@
       "height": 140,
       "strokeColor": "#047857",
       "seed": 64116,
-      "versionNonce": 65116,
+      "versionNonce": 1823908212,
       "points": [
         [
           0,
@@ -3903,12 +4496,21 @@
       "roughness": 0,
       "opacity": 100,
       "angle": 0,
-      "version": 1,
+      "version": 2,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
-      "locked": false
+      "locked": false,
+      "lastCommittedPoint": null,
+      "index": "b0s",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "line",
@@ -3919,7 +4521,7 @@
       "height": 0,
       "strokeColor": "#047857",
       "seed": 64117,
-      "versionNonce": 65117,
+      "versionNonce": 1486184396,
       "points": [
         [
           0,
@@ -3937,12 +4539,21 @@
       "roughness": 0,
       "opacity": 100,
       "angle": 0,
-      "version": 1,
+      "version": 2,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
-      "locked": false
+      "locked": false,
+      "lastCommittedPoint": null,
+      "index": "b0t",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
     },
     {
       "type": "arrow",
@@ -3953,7 +4564,7 @@
       "height": 25,
       "strokeColor": "#047857",
       "seed": 64118,
-      "versionNonce": 65118,
+      "versionNonce": 768234228,
       "points": [
         [
           0,
@@ -3975,17 +4586,24 @@
       "roughness": 0,
       "opacity": 100,
       "angle": 0,
-      "version": 1,
+      "version": 2,
       "isDeleted": false,
       "groupIds": [],
-      "boundElements": null,
+      "boundElements": [],
       "link": null,
-      "locked": false
+      "locked": false,
+      "lastCommittedPoint": null,
+      "index": "b0u",
+      "frameId": null,
+      "roundness": null,
+      "updated": 1796242432107
     }
   ],
   "appState": {
-    "viewBackgroundColor": "#ffffff",
-    "gridSize": 20
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
   },
   "files": {}
 }

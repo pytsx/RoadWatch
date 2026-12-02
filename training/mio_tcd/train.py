@@ -12,6 +12,7 @@ def main():
     # Import tardio deixa configuração acessível sem carregar o backend YOLO.
     model = YOLO(settings.base_model)
     model.train(**asdict(options), patience=15, close_mosaic=10, exist_ok=False)
+    
     print(f"Checkpoint: {model.trainer.best}") # type: ignore
 
 

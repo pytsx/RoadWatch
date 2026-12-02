@@ -22,6 +22,7 @@ class CameraProvider(Protocol):
     def cameras(self, group: str) -> list[Camera]: ...
     def snapshot(self, group: str, camera_id: str) -> bytes: ...
 
+    # O NoRedirect é usado para evitar redirecionamentos HTTP, que podem indicar que a imagem não está mais disponível.
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args):
@@ -29,6 +30,8 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def download(url: str, limit: int) -> bytes:
+    
+    # o bloco build_opener.open() é usado para abrir a URL e ler os dados, com um limite de bytes para evitar downloads excessivos.
     with build_opener(NoRedirect()).open(url, timeout=12) as response:
         data = response.read(limit + 1)
     if len(data) > limit:
@@ -51,6 +54,7 @@ class Caltrans:
             cached = self.cache.get(group)
             if cached and monotonic() < cached[0]:
                 return cached[1]
+            
         url = f"https://cwwp2.dot.ca.gov/data/d{group}/cctv/cctvStatusD{int(group):02}.json"
         records = json.loads(download(url, 16 << 20)).get("data")
         if not isinstance(records, list):
@@ -65,7 +69,8 @@ class Caltrans:
             if parts.scheme != "https" or parts.netloc != "cwwp2.dot.ca.gov":
                 continue
             name = camera.get("location", {}).get("locationName") or camera.get("index")
-            key = sha256(image.encode()).hexdigest()[:24]
+            # a key serve como identificador único da câmera, derivado do hash SHA-256 da URL da imagem, truncado para 24 caracteres.
+            key = sha256(image.encode()).hexdigest()[:24] 
             catalog[key] = (Camera(key, str(name)), image)
         with self.lock:
             self.cache[group] = monotonic() + 300, catalog
