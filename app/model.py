@@ -4,7 +4,7 @@ from threading import Lock
 from PIL import Image
 
 from app.domain import CLASSES, Detection
-IMAGE_SIZE = 320
+from config import CONFIG
 
 
 class RoadDetector:
@@ -16,7 +16,12 @@ class RoadDetector:
             raise ValueError("O checkpoint precisa usar as cinco classes do RoadWatch.")
         self.lock = Lock()
 
-    def predict(self, image: Image.Image, confidence: float, image_size: int = IMAGE_SIZE) -> list[Detection]:
+    def predict(
+        self,
+        image: Image.Image,
+        confidence: float,
+        image_size: int = CONFIG.inference.image_size,
+    ) -> list[Detection]:
         with self.lock:
             result = self.model.predict(image, conf=confidence, imgsz=image_size, verbose=False)[0]
         return [

@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "excalidraw-diagram": {
+      "commit": "8646fcc9f74f38539c6cdb4c969723336a96ddcd",
+      "computedHash": "5ef0cd32fcb8f0ea8a65a7c48fc4cfd29047db2475caa0c4241d0f22f0f20ecc",
+      "skillPath": "SKILL.md",
+      "source": "coleam00/excalidraw-diagram-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

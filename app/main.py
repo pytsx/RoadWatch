@@ -1,9 +1,7 @@
 import io
 import math
-import os
 import time
 from contextlib import asynccontextmanager
-from pathlib import Path
 from typing import Annotated
 
 from fastapi import FastAPI, File, HTTPException, Query, Request, UploadFile
@@ -13,16 +11,12 @@ from PIL import Image, UnidentifiedImageError
 from app.cameras import router as cameras_router
 from app.domain import summarize
 from app.model import RoadDetector
-
-ANALYSIS_IMAGE_SIZE = 640
-MAX_BYTES = 8 * 1024 * 1024
-MAX_PIXELS = 16_000_000
-DEFAULT_WEIGHTS = Path(__file__).resolve().parents[1] / "runs/train/weights/best.pt"
+from config import CONFIG
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    weights = Path(os.getenv("ROADWATCH_WEIGHTS", str(DEFAULT_WEIGHTS)))
+    weights = CONFIG.app.weights
     app.state.detector = RoadDetector(weights) if weights.is_file() else None
     yield
 
@@ -49,20 +43,21 @@ def analyze(
     top: Coordinate = 0,
     right: Coordinate = 1,
     bottom: Coordinate = 1,
-    limit: Annotated[int, Query(ge=1, le=300)] = 5,
-    confidence: Annotated[float, Query(gt=0, le=1)] = 0.35,
+    limit: Annotated[int, Query(ge=1, le=CONFIG.inference.max_alert_limit)] = CONFIG.inference.alert_limit,
+    confidence: Annotated[float, Query(gt=0, le=1)] = CONFIG.inference.confidence,
 ):
     if left >= right or top >= bottom:
         raise HTTPException(422, "A zona deve ter largura e altura positivas.")
     detector = request.app.state.detector
     if detector is None:
         raise HTTPException(503, "Treine o modelo e reinicie o servidor com o best.pt.")
-    data = file.file.read(MAX_BYTES + 1)
-    if len(data) > MAX_BYTES:
+
+    data = file.file.read(CONFIG.inference.max_upload_bytes + 1)
+    if len(data) > CONFIG.inference.max_upload_bytes:
         raise HTTPException(413, "A imagem pode ter até 8 MiB.")
     try:
         with Image.open(io.BytesIO(data), formats=["JPEG", "PNG", "WEBP"]) as source:
-            if source.width * source.height > MAX_PIXELS:
+            if source.width * source.height > CONFIG.inference.max_image_pixels:
                 raise HTTPException(413, "A imagem pode ter até 16 megapixels.")
             image = source.convert("RGB")
     except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as exc:
@@ -77,7 +72,7 @@ def analyze(
     detections = detector.predict(
         crop,
         confidence,
-        image_size=ANALYSIS_IMAGE_SIZE
+        image_size=CONFIG.inference.image_size
     )
 
     inference_time_ms = (time.perf_counter() - start_time) * 1000
@@ -102,6 +97,13 @@ def analyze(
     return result
 
 
-FRONTEND_DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
-STATIC_DIR = FRONTEND_DIST if (FRONTEND_DIST / "index.html").is_file() else Path(__file__).with_name("static")
-app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="web")
+app.mount(
+    "/",
+    StaticFiles(
+        directory=(CONFIG.app.frontend_dist
+                   if (CONFIG.app.frontend_dist / "index.html").is_file()
+                   else CONFIG.app.static_directory),
+        html=True,
+    ),
+    name="web",
+)

@@ -393,13 +393,11 @@ Armazene os arquivos em `datasets/raw/`.
 ### Preparação do dataset
 
 ```bash
-python3 -m training.prepare \
-  --annotations datasets/raw/annotations_trainval2017.zip \
-  --images datasets/raw/val2017.zip \
-  --output datasets/roadwatch \
-  --sizes 500 100 100 \
-  --seed 42
+python3 -m training.coco.prepare
 ```
+
+Os caminhos dos arquivos COCO e os parâmetros de divisão ficam em
+`COCO`, em `config/coco.py`.
 
 ### Treinamento
 
@@ -410,15 +408,27 @@ O notebook utilizado no treinamento V2 está disponível em:
 O notebook registra o procedimento de treinamento realizado
 no Google Colab.
 
+Para executar os pipelines locais por provedor:
+
+```bash
+python3 -m training.coco.train
+python3 -m training.mio_tcd.prepare
+python3 -m training.mio_tcd.train
+python3 -m training.mio_tcd.test
+```
+
 ### Avaliação local
 
 ```bash
-python3 -m training.run test \
-  --weights runs/train/weights/best.pt \
-  --imgsz 640 \
-  --batch 4 \
-  --device cpu
+python3 -m training.coco.test
 ```
+
+As configurações específicas do COCO ficam em `COCO`, em `config/coco.py`;
+dispositivo, batch, threads, workers e plots compartilhados ficam em `CONFIG.training`.
+
+O pipeline MIO-TCD usa os módulos `training.mio_tcd.prepare`,
+`training.mio_tcd.train` e `training.mio_tcd.test`; seu código reutiliza os tipos
+e a montagem de opções em `training.shared`.
 
 ## 13. Testes automatizados
 
@@ -486,7 +496,11 @@ RoadWatch/
 │   ├── domain.py
 │   ├── cameras.py
 │   ├── providers.py
-│   └── settings.py
+│   └── ...
+├── config/
+│   ├── __init__.py
+│   ├── coco.py
+│   └── miotcd.py
 ├── datasets/
 ├── docs/
 │   ├── evidencias/
@@ -500,9 +514,34 @@ RoadWatch/
 ├── tests/
 │   ├── test_api.py
 │   └── test_domain.py
-├── training/
-│   ├── prepare.py
-│   └── run.py
+??? training/
+?   ??? __init__.py
+?   ??? shared/
+?   ?   ??? adapter.py
+?   ?   ??? config.py
+?   ?   ??? geometry.py
+?   ?   ??? prepare.py
+?   ?   ??? registry.py
+?   ?   ??? sampling.py
+?   ?   ??? stats.py
+?   ?   ??? types.py
+?   ?   ??? writer.py
+?   ??? coco/
+?   ?   ??? adapter.py
+?   ?   ??? config.py
+?   ?   ??? prepare.py
+?   ?   ??? sampling.py
+?   ?   ??? train.py
+?   ?   ??? types.py
+?   ?   ??? test.py
+?   ??? mio_tcd/
+?       ??? adapter.py
+?       ??? config.py
+?       ??? prepare.py
+?       ??? sampling.py
+?       ??? train.py
+?       ??? types.py
+?       ??? test.py
 ├── requirements.txt
 ├── requirements-dev.txt
 └── README.md
