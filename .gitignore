@@ -10,17 +10,8 @@ __pycache__/
 datasets/
 
 # Resultados e checkpoints gerados durante treino e avaliação
-runs/**
-!runs/train/
-!runs/train/weights/
-!runs/train/weights/best.pt
 
 # Pesos auxiliares baixados automaticamente
-*.pt
-!runs/train/weights/best.pt
-!runs/miotcd/train/weights/best.pt
-!runs/miotcd/train_v2/weights/best.pt
-
 # Imagens e vídeos locais de teste
 *.jpg
 *.jpeg
