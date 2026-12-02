@@ -1,6 +1,7 @@
 import io
 import math
 import os
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Annotated
@@ -70,12 +71,35 @@ def analyze(
     w, h = image.size
     x, y = math.floor(left * w), math.floor(top * h)
     crop = image.crop((x, y, math.ceil(right * w), math.ceil(bottom * h)))
-    detections = detector.predict(crop, confidence, image_size=ANALYSIS_IMAGE_SIZE)
+
+    start_time = time.perf_counter()
+
+    detections = detector.predict(
+        crop,
+        confidence,
+        image_size=ANALYSIS_IMAGE_SIZE
+    )
+
+    inference_time_ms = (time.perf_counter() - start_time) * 1000
+
     for detection in detections:
         x1, y1, x2, y2 = detection.box
-        detection.box = ((x + x1 * crop.width) / w, (y + y1 * crop.height) / h,
-                         (x + x2 * crop.width) / w, (y + y2 * crop.height) / h)
-    return summarize(detections, zone, limit)
+        detection.box = (
+            (x + x1 * crop.width) / w,
+            (y + y1 * crop.height) / h,
+            (x + x2 * crop.width) / w,
+            (y + y2 * crop.height) / h
+        )
+
+    result = summarize(detections, zone, limit)
+
+    result["inference_time_ms"] = round(inference_time_ms, 2)
+    result["image_width"] = w
+    result["image_height"] = h
+    result["confidence_threshold"] = confidence
+    result["alert_limit"] = limit
+
+    return result
 
 
 FRONTEND_DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"

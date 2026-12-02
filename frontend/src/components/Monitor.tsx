@@ -1,3 +1,4 @@
+import { saveHistory } from "../lib/history";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   FULL,
@@ -312,40 +313,76 @@ export function Monitor() {
 
   const process = async () => {
     if (!file || busy || (!isVideo && !imageRef.current)) return;
+
     update({ busy: true });
     update({ analysis: null });
+
     try {
       if (isVideo) {
-        let peak = 0,
-          alerts = 0;
-        const frames = Math.max(1, Math.min(30, duration || 1));
+        let peak = 0;
+        let alerts = 0;
+        let peakResult: Analysis | null = null;
+
+        const frames = Math.max(
+          1,
+          Math.min(30, duration || 1)
+        );
+
         for (let second = 0; second < frames; second++) {
-          update({ status: `Analisando quadro ${second + 1} de ${frames}…` });
+          update({
+            status: `Analisando quadro ${second + 1} de ${frames}…`,
+          });
+
           const result = await analyze(second);
+
           if (result) {
             update({ analysis: result });
-            peak = Math.max(peak, result.total);
+
+            if (!peakResult || result.total > peak) {
+              peakResult = result;
+              peak = result.total;
+            }
+
             alerts += Number(result.alert);
           }
         }
+
+        if (peakResult) {
+          saveHistory(peakResult, "Vídeo", alerts > 0);
+        }
+
         update({
-          status: `Pico de ${peak} ${peak === 1 ? "veículo" : "veículos"} na zona · ${alerts} ${alerts === 1 ? "quadro em alerta" : "quadros em alerta"}.`,
+          status: `Pico de ${peak} veículos na zona · ${alerts} quadros em alerta.`,
         });
+
       } else {
         update({ status: "Analisando imagem…" });
+
         const result = await analyze();
+
         if (result) {
           update({ analysis: result });
+
+          saveHistory(
+            result,
+            cameraPath ? "Câmera" : "Imagem"
+          );
+
           update({
             status:
               "Imagem processada. Caixas amarelas estão na zona selecionada.",
           });
         }
       }
+
     } catch (error) {
       update({
-        status: error instanceof Error ? error.message : "Falha na análise.",
+        status:
+          error instanceof Error
+            ? error.message
+            : "Falha na análise.",
       });
+
     } finally {
       update({ busy: false });
     }

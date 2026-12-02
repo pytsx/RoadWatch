@@ -24,6 +24,11 @@ export type Analysis = {
   counts: Record<string, number>;
   total: number;
   alert: boolean;
+  inference_time_ms?: number;
+  image_width?: number;
+  image_height?: number;
+  confidence_threshold?: number;
+  alert_limit?: number;
 };
 export type Zone = [number, number, number, number];
 export const FULL: Zone = [0, 0, 1, 1];
