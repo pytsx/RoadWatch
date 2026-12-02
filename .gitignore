@@ -18,6 +18,8 @@ runs/**
 # Pesos auxiliares baixados automaticamente
 *.pt
 !runs/train/weights/best.pt
+!runs/miotcd/train/weights/best.pt
+!runs/miotcd/train_v2/weights/best.pt
 
 # Imagens e vídeos locais de teste
 *.jpg
